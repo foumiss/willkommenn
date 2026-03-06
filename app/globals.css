@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fcfbf8;
+  color: #10131a;
+}
+
+.prose-content p {
+  margin-bottom: 1.25rem;
+  font-size: 1.075rem;
+  line-height: 1.95;
+  color: rgba(16, 19, 26, 0.82);
+}
